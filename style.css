@@ -1,11 +1,13 @@
 :root {
-    --primary-color: #007bff;
-    --primary-hover: #0056b3;
-    --light-bg: #f8f9fa;
-    --white-bg: #ffffff;
-    --text-color: #343a40;
-    --border-color: #dee2e6;
-    --shadow-color: rgba(0, 0, 0, 0.05);
+    --primary-color: #4FD1C5; /* Muted Teal/Cyan */
+    --primary-hover: #81E6D9; /* Lighter Teal for hover */
+    --light-bg: #1A202C;      /* Dark Desaturated Blue */
+    --white-bg: #2D3748;      /* Lighter Dark Gray for containers */
+    --text-color: #E2E8F0;    /* Soft Off-White */
+    --border-color: #4A5568;   /* Subtle Dark Gray */
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --intro-text-color: #A0AEC0; /* Lighter Gray for intro text */
+    --option-hover-bg: #4A5568;  /* Corresponds to border color */
 }
 
 body {
@@ -42,7 +44,7 @@ h1 {
 .intro-text {
     text-align: center;
     margin-bottom: 30px;
-    color: #6c757d;
+    color: var(--intro-text-color);
 }
 
 .question-group {
@@ -50,7 +52,7 @@ h1 {
     border: 1px solid var(--border-color);
     padding: 20px;
     border-radius: 8px;
-    background-color: #fdfdfd;
+    background-color: var(--white-bg); /* Use container background */
 }
 
 .question-group legend {
@@ -70,7 +72,7 @@ h1 {
 }
 
 .options label:hover {
-    background-color: #e9ecef;
+    background-color: var(--option-hover-bg);
 }
 
 .options input[type="radio"] {
@@ -82,7 +84,7 @@ button[type="submit"] {
     width: 100%;
     padding: 15px;
     background-color: var(--primary-color);
-    color: #fff;
+    color: #1A202C; /* Dark text on buttons for contrast */
     border: none;
     border-radius: 8px;
     font-size: 1.2em;
